@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T23:05:14.659Z",
-  "cacheUpdatedAt": "2026-12-03T23:05:14.659Z",
-  "marketUpdatedAt": "2026-12-03T23:04:04.946Z",
-  "cacheSlotKey": "2026-12-03-1635",
-  "marketWindowET": "16:35 ET",
+  "updatedAt": "2026-12-04T21:24:27.041Z",
+  "cacheUpdatedAt": "2026-12-04T21:24:27.041Z",
+  "marketUpdatedAt": "2026-12-04T21:23:07.641Z",
+  "cacheSlotKey": "2026-12-04-0945",
+  "marketWindowET": "09:45 ET",
   "source": "metals.dev",
   "items": [
     {
@@ -11,72 +11,72 @@
       "symbol": "Au",
       "name": "Gold",
       "unit": "USD/oz t",
-      "nativePrice": 3727.46,
-      "usdPerGram": 119.840532
+      "nativePrice": 3784.505,
+      "usdPerGram": 121.67457
     },
     {
       "code": "platinum",
       "symbol": "Pt",
       "name": "Platinum",
       "unit": "USD/oz t",
-      "nativePrice": 1358.2,
-      "usdPerGram": 43.667111
+      "nativePrice": 1379.511,
+      "usdPerGram": 44.352275
     },
     {
       "code": "palladium",
       "symbol": "Pd",
       "name": "Palladium",
       "unit": "USD/oz t",
-      "nativePrice": 949.688,
-      "usdPerGram": 30.533155
+      "nativePrice": 966.215,
+      "usdPerGram": 31.06451
     },
     {
       "code": "silver",
       "symbol": "Ag",
       "name": "Silver",
       "unit": "USD/oz t",
-      "nativePrice": 45.848,
-      "usdPerGram": 1.474046
+      "nativePrice": 46.1795,
+      "usdPerGram": 1.484704
     },
     {
       "code": "nickel",
       "symbol": "Ni",
       "name": "Nickel",
       "unit": "USD/ton",
-      "nativePrice": 15737.5,
-      "usdPerGram": 0.015738
+      "nativePrice": 15568.5,
+      "usdPerGram": 0.015569
     },
     {
       "code": "copper",
       "symbol": "Cu",
       "name": "Copper",
       "unit": "USD/ton",
-      "nativePrice": 12531.482,
-      "usdPerGram": 0.012531
+      "nativePrice": 12469.7526,
+      "usdPerGram": 0.01247
     },
     {
       "code": "zinc",
       "symbol": "Zn",
       "name": "Zinc",
       "unit": "USD/ton",
-      "nativePrice": 3532.59,
-      "usdPerGram": 0.003533
+      "nativePrice": 3548.14,
+      "usdPerGram": 0.003548
     },
     {
       "code": "aluminum",
       "symbol": "Al",
       "name": "Aluminum",
       "unit": "USD/ton",
-      "nativePrice": 2827.8,
-      "usdPerGram": 0.002828
+      "nativePrice": 2840.6,
+      "usdPerGram": 0.002841
     },
     {
       "code": "lead",
       "symbol": "Pb",
       "name": "Lead",
       "unit": "USD/ton",
-      "nativePrice": 1875.6,
-      "usdPerGram": 0.001876
+      "nativePrice": 1878.1,
+      "usdPerGram": 0.001878
     }
   ]
 }
