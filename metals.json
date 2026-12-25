@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T19:13:58.296Z",
-  "cacheUpdatedAt": "2026-12-25T19:13:58.296Z",
-  "marketUpdatedAt": "2026-12-25T19:13:05.603Z",
-  "cacheSlotKey": "2026-12-25-0945",
-  "marketWindowET": "09:45 ET",
+  "updatedAt": "2026-12-25T23:27:46.807Z",
+  "cacheUpdatedAt": "2026-12-25T23:27:46.807Z",
+  "marketUpdatedAt": "2026-12-25T23:27:03.190Z",
+  "cacheSlotKey": "2026-12-25-1635",
+  "marketWindowET": "16:35 ET",
   "source": "metals.dev",
   "items": [
     {
@@ -51,8 +51,8 @@
       "symbol": "Cu",
       "name": "Copper",
       "unit": "USD/ton",
-      "nativePrice": 12187.0536,
-      "usdPerGram": 0.012187
+      "nativePrice": 12190.9778,
+      "usdPerGram": 0.012191
     },
     {
       "code": "zinc",
