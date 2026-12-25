@@ -1,10 +1,10 @@
 {
-  "lastAttemptedAt": "2026-12-24T23:42:06.302Z",
-  "lastSuccessfulAt": "2026-12-24T23:42:06.658Z",
+  "lastAttemptedAt": "2026-12-25T19:13:58.036Z",
+  "lastSuccessfulAt": "2026-12-25T19:13:58.296Z",
   "lastError": null,
   "lastErrorAt": null,
-  "lastSlotKey": "2026-12-24-1635",
-  "lastMarketUpdatedAt": "2026-12-24T23:41:03.110Z",
-  "marketWindowET": "16:35 ET",
+  "lastSlotKey": "2026-12-25-0945",
+  "lastMarketUpdatedAt": "2026-12-25T19:13:05.603Z",
+  "marketWindowET": "09:45 ET",
   "source": "metals.dev"
 }
