@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T20:39:46.241Z",
-  "cacheUpdatedAt": "2026-12-29T20:39:46.241Z",
-  "marketUpdatedAt": "2026-12-29T20:38:03.908Z",
-  "cacheSlotKey": "2026-12-29-0945",
-  "marketWindowET": "09:45 ET",
+  "updatedAt": "2026-12-30T00:58:50.768Z",
+  "cacheUpdatedAt": "2026-12-30T00:58:50.768Z",
+  "marketUpdatedAt": "2026-12-30T00:58:03.145Z",
+  "cacheSlotKey": "2026-12-29-1635",
+  "marketWindowET": "16:35 ET",
   "source": "metals.dev",
   "items": [
     {
@@ -11,32 +11,32 @@
       "symbol": "Au",
       "name": "Gold",
       "unit": "USD/oz t",
-      "nativePrice": 3542.845,
-      "usdPerGram": 113.905027
+      "nativePrice": 3548.815,
+      "usdPerGram": 114.096967
     },
     {
       "code": "platinum",
       "symbol": "Pt",
       "name": "Platinum",
       "unit": "USD/oz t",
-      "nativePrice": 1386.773,
-      "usdPerGram": 44.585754
+      "nativePrice": 1393.777,
+      "usdPerGram": 44.810938
     },
     {
       "code": "palladium",
       "symbol": "Pd",
       "name": "Palladium",
       "unit": "USD/oz t",
-      "nativePrice": 923.207,
-      "usdPerGram": 29.681772
+      "nativePrice": 923.862,
+      "usdPerGram": 29.702831
     },
     {
       "code": "silver",
       "symbol": "Ag",
       "name": "Silver",
       "unit": "USD/oz t",
-      "nativePrice": 41.1475,
-      "usdPerGram": 1.322922
+      "nativePrice": 41.2775,
+      "usdPerGram": 1.327101
     },
     {
       "code": "nickel",
@@ -51,8 +51,8 @@
       "symbol": "Cu",
       "name": "Copper",
       "unit": "USD/ton",
-      "nativePrice": 12028.3867,
-      "usdPerGram": 0.012028
+      "nativePrice": 12023.4263,
+      "usdPerGram": 0.012023
     },
     {
       "code": "zinc",
